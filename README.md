@@ -1,108 +1,68 @@
-<h1 align="center">Olá 👋, me chamo Sara Gabrielly</h1>
-<p align="center">
-  <strong>Estudante de Engenharia da Computação na UFRN</strong>
-</p>
+# Hi, I'm Sara 👋
 
-<p align="center">
-  <a href="https://linkedin.com/in/saransilv" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://sgnsilv.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/-Portfólio%20Online-purple?style=flat&logo=Globe&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="mailto:sara.silva.114@ufrn.edu.br">
-    <img src="https://img.shields.io/badge/-Email-c14438?style=flat&logo=Gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+Computer Engineering student at UFRN and Software Development Intern at the
+Federal Justice of Rio Grande do Norte (JFRN).
 
----
+I work mainly with full-stack development and AI-powered applications, while
+exploring algorithms, machine learning, robotics, and embedded systems through
+academic and personal projects.
 
-### 👩‍💻 Sobre Mim
+## Currently working with
 
-Sou estudante de Engenharia da Computação, com sólida formação técnica em Mecatrônica. Atualmente, meu foco é o **Desenvolvimento Web Fullstack** e **Engenharia de Software**. Tenho experiência criando interfaces modernas com **React/Next.js** e sistemas robustos de backend com **Python** e **Java/Spring Boot**.
+- **Backend:** Java, Spring Boot, Python, FastAPI
+- **Frontend:** Angular, TypeScript, React, Next.js
+- **Data & Infrastructure:** PostgreSQL, MongoDB, Docker, RabbitMQ
+- **AI:** RAG, LLMs, embeddings, vector search, NLP and Machine Learning
+- **Other interests:** Algorithms, Graphs, Robotics, Embedded Systems and
+  Digital Signal Processing
 
----
+## Featured Projects
 
-### 🚀 Stack Principal
+### 🏙️ Morada Digital
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Nextjs"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-</p>
+A condominium management platform built from scratch, with authentication,
+role-based access, common-area reservations, announcements and document
+management.
 
----
+**React · Firebase · Firestore**
 
-### ⭐ Projetos de Destaque
+🌐 **[Live Demo](https://sitecta-18bf9.web.app/login)**  
+💻 **[Source Code](https://github.com/Sgnsilv/morada-digital-app)**
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">☕ MandalaClass (Backend Java)</h3>
-      <p align="center">
-        API RESTful para gestão escolar desenvolvida com <strong>Spring Boot 3</strong>. Foco em arquitetura segura e escalável.
-        <br/>
-        <ul>
-          <li>Autenticação <strong>JWT</strong> e Spring Security</li>
-          <li>Persistência com <strong>JPA / Hibernate</strong></li>
-          <li>Arquitetura em Camadas</li>
-        </ul>
-        <br/>
-        <a href="https://github.com/sgnsilv/MandalaClass" target="_blank">
-          <img src="https://img.shields.io/badge/Ver%20Código-ED8B00?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🍽️ Mandaladaka (Fullstack)</h3>
-      <p align="center">
-        Sistema de gestão de restaurantes com <strong>Next.js</strong> (Front) e <strong>Flask</strong> (Back).
-        <br/>
-        <ul>
-           <li>Gestão de pedidos e mesas em tempo real</li>
-           <li>Integração via API REST</li>
-           <li>Dockerização da aplicação</li>
-        </ul>
-        <br/>
-        <a href="https://github.com/sgnsilv/Mandaladaka" target="_blank">
-          <img src="https://img.shields.io/badge/Ver%20Código-blue?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🏢 Morada Digital (React App)</h3>
-      <p align="center">
-        Aplicação web para gestão condominial. Foco em componentização reutilizável, <strong>UX/UI</strong> e responsividade.
-        <br/><br/>
-        <a href="https://github.com/sgnsilv/morada-digital-app" target="_blank">
-          <img src="https://img.shields.io/badge/Ver%20Código-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">📍 Mapa Gastronômico</h3>
-      <p align="center">
-        Aplicação interativa com <strong>Streamlit</strong> para mapear festivais gastronômicos em Natal/RN, com filtragem de dados.
-        <br/><br/>
-        <a href="https://github.com/sgnsilv/festival_map">Link do Projeto</a>
-      </p>
-    </td>
-  </tr>
-</table>
+### 🚗 RideSmart
+Urban mobility optimization using real road networks from Natal, Brazil.
+The project models pedestrian and vehicle networks as graphs and compares
+shortest-path algorithms such as Dijkstra, A* and Bidirectional Dijkstra.
 
----
+**Python · OSMnx · NetworkX · Graph Algorithms**
 
-<details>
-  <summary>📊 Estatísticas do GitHub</summary>
-  <p align="center">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=sgnsilv&show_icons=true&locale=pt-br&theme=dark" alt="stats" />
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sgnsilv&layout=compact&locale=pt-br&theme=dark" alt="langs" />
-  </p>
-</details>
+[Repository](https://github.com/Sgnsilv/RideSmart)
+
+### 📊 ThesisMiner
+Text-mining pipeline for analyzing technological trends in Computer Engineering
+undergraduate theses using NLP and unsupervised Machine Learning.
+
+**Python · NLP · TF-IDF · NMF · Scikit-learn**
+
+[Repository](https://github.com/gabriel26077/ThesisMiner)
+
+### 🍽️ Mandaladaka
+Full-stack restaurant management application for handling orders and tables.
+
+**Next.js · Flask · MariaDB**
+
+[Repository](https://github.com/Sgnsilv/Mandaladaka)
+
+## Research & Engineering
+
+My academic experience also includes:
+
+- Deep Learning applied to genomic classification of SARS-CoV-2 variants
+- Exploratory research with EMG signals for robotic arm control
+- Robotics and prototyping activities with IEEE RAS
+- Digital Signal Processing with Python and MATLAB
+
+## Let's connect
+
+- [LinkedIn](https://linkedin.com/in/saransilv)
+- [Portfolio](https://sgnsilv.github.io)
