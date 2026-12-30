@@ -108,9 +108,13 @@ Gestão condominial com autenticação, perfis, reservas de áreas comuns, contr
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sgnsilv&show_icons=true&hide_border=true&bg_color=fff0f6&title_color=d6336c&icon_color=c77dff&text_color=5a189a" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sgnsilv&layout=compact&hide_border=true&bg_color=fff0f6&title_color=d6336c&text_color=5a189a" />
+<img src="https://streak-stats.demolab.com?user=Sgnsilv&hide_border=true&background=FFF0F6&ring=D6336C&fire=C77DFF&currStreakNum=5A189A&sideNums=5A189A&currStreakLabel=D6336C&sideLabels=D6336C&dates=9D4EDD&stroke=FFAFCC" alt="Sequência de contribuições" />
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sgnsilv&theme=nord_bright" alt="Linguagens" />
 
 </div>
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:cdb4db,50:ffafcc,100:ffc8dd&height=100&section=footer" width="100%"/>
