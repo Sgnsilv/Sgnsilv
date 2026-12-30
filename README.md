@@ -1,85 +1,116 @@
-# Olá, me chamo Sara! 👋
+<div align="center">
 
-Estudante de Engenharia da Computação na Universidade Federal do Rio Grande do Norte (UFRN) e técnica em Mecatrônica pelo Instituto Federal do Rio Grande do Norte (IFRN).
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc8dd,50:ffafcc,100:cdb4db&height=180&section=header&text=Olá,%20eu%20sou%20a%20Sara!%20🌸&fontSize=38&fontColor=5a189a&animation=fadeIn" width="100%"/>
 
-Atualmente, atuo como bolsista de desenvolvimento de software na Justiça Federal do Rio Grande do Norte (JFRN), trabalhando com desenvolvimento full stack e integração de soluções de inteligência artificial em sistemas institucionais.
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&pause=1000&color=D6336C&center=true&vCenter=true&width=600&lines=Dev+full+stack+%E2%9C%A8;Java+%C2%B7+Spring+Boot+%C2%B7+Angular;IA+aplicada%3A+RAG%2C+LLMs+e+busca+vetorial;Aberta+a+oportunidades+de+est%C3%A1gio+%F0%9F%92%BC" alt="Typing SVG" />
 
+<p>
+  <a href="https://linkedin.com/in/saransilv"><img src="https://img.shields.io/badge/LinkedIn-ffafcc?style=for-the-badge&logo=linkedin&logoColor=5a189a"/></a>
+  <a href="https://sgnsilv.github.io"><img src="https://img.shields.io/badge/Portfólio-cdb4db?style=for-the-badge&logo=githubpages&logoColor=5a189a"/></a>
+  <a href="mailto:sara.silva.114@ufrn.edu.br"><img src="https://img.shields.io/badge/E--mail-ffc8dd?style=for-the-badge&logo=gmail&logoColor=5a189a"/></a>
+</p>
 
-## Experiência profissional
+</div>
 
-**Bolsista de Desenvolvimento de Software — UFRN/JFRN**  
-Março de 2026 – atualmente
+## 🎀 Sobre mim
 
-- Desenvolvimento e manutenção de aplicações web.
-- Implementação e integração de APIs REST.
-- Desenvolvimento de soluções com inteligência artificial generativa e RAG.
-- Testes automatizados, revisão de código e metodologias ágeis.
+- 💻 Desenvolvedora full stack e estudante de **Engenharia da Computação na UFRN**
+- 🔧 Técnica em **Mecatrônica** pelo IFRN
+- ⚖️ Trabalho com **Java, Spring Boot e Angular** em sistemas da Justiça Federal do RN (JFRN)
+- 🤖 Desenvolvo projetos pessoais usando **IA aplicada**: RAG, busca vetorial e LLMs
+- 🌷 Aberta a oportunidades de **estágio e desenvolvimento**
 
-## Tecnologias e ferramentas
+## 💼 Experiência
 
-| Área | Tecnologias |
-|---|---|
-| Linguagens | Python, Java, TypeScript, JavaScript, C/C++ |
-| Backend | Spring Boot, FastAPI, Flask |
-| Frontend | Angular, React, Next.js |
-| Bancos de dados | PostgreSQL, MongoDB, MySQL, Firebase, PGVector |
-| Infraestrutura | Docker, RabbitMQ, Git, Linux |
-| Inteligência artificial | Scikit-learn, LLMs, RAG, NLP, embeddings e Machine Learning |
+**Bolsista de Desenvolvimento de Software · UFRN/JFRN** <sub>março de 2026 até o momento</sub>
 
-## Projetos em destaque
+- 🌸 Aplicações web com Angular, TypeScript, Java e Spring Boot em time Scrum
+- 🌸 APIs REST, regras de negócio, segurança, persistência e integrações
+- 🌸 IA generativa para o domínio jurídico: RAG, busca vetorial, transcrição e análise de documentos
+- 🌸 Revisão de código, testes automatizados e documentação de APIs
 
-### Mandaladaka
+## 🛠️ Tecnologias
 
-Sistema web de gerenciamento de restaurantes, desenvolvido em equipe na disciplina de Engenharia de Software. Contempla gerenciamento de mesas, pedidos, cardápios e fluxo de atendimento, utilizando arquitetura hexagonal no backend.
+<div align="center">
 
-**Next.js · React · TypeScript · Flask · MySQL**
+<img src="https://skillicons.dev/icons?i=java,spring,angular,ts,python,fastapi,flask,react,nextjs&theme=light" /><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,docker,rabbitmq,git,gitlab,linux&theme=light" />
 
-[Repositório](https://github.com/Sgnsilv/Mandaladaka)
+<br/>
 
-### Morada Digital
+![IA](https://img.shields.io/badge/LLMs-ffafcc?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-ffc8dd?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-cdb4db?style=flat-square) ![NLP](https://img.shields.io/badge/NLP-bde0fe?style=flat-square) ![PGVector](https://img.shields.io/badge/PGVector-ffafcc?style=flat-square) ![Visão computacional](https://img.shields.io/badge/Vis%C3%A3o%20computacional-ffc8dd?style=flat-square)
 
-Plataforma de gerenciamento condominial e meu primeiro projeto de desenvolvimento web. Inclui autenticação, perfis de usuários, reservas de áreas comuns, controle de visitantes, mural de avisos e gerenciamento de documentos.
+</div>
 
-**React · JavaScript · Firebase · Firestore**
+## 🌟 Projetos em destaque
 
-[Demonstração](https://sitecta-18bf9.web.app/login) | [Repositório](https://github.com/Sgnsilv/morada-digital-app)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### ResearchAtlas
+### 🛒 [Mandaxpress](https://github.com/Sgnsilv/Mandaxpress)
+Sistema de PDV para eventos, criado para o Festival do Açaí. Vendas rápidas, comandas abertas, créditos antecipados, estornos auditáveis e fechamento de caixa, com sessão no servidor, proteção contra CSRF e testes contra banco real.
 
-Projeto de aprendizado de máquina voltado à organização e exploração de artigos científicos por similaridade semântica, utilizando embeddings e algoritmos de clusterização.
+`Next.js` `TypeScript` `Flask` `MariaDB` `Docker` `Caddy`
 
-**Python · Machine Learning · NLP · Streamlit**
+</td>
+<td width="50%" valign="top">
 
-[Repositório](https://github.com/Sgnsilv/ResearchAtlas)
+### 📦 [PackMeasure](https://github.com/Sgnsilv/PackMeasure)
+Medição 3D de objetos com visão estéreo e recomendação automática de embalagens dos Correios. Erro epipolar médio de 0,518 px e reconstrução 3D com erro abaixo de 1 mm.
 
-### RideSmart
+`Python` `OpenCV` `Streamlit` `Plotly`
 
-Projeto de otimização da mobilidade urbana utilizando redes viárias reais de Natal/RN, com modelagem de grafos e comparação de algoritmos de caminhos mínimos.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Python · OSMnx · NetworkX · Algoritmos em grafos**
+### 📚 [ResearchAtlas](https://github.com/Sgnsilv/ResearchAtlas)
+Exploração de artigos científicos por similaridade semântica, com embeddings, clusterização e grafos de citações.
 
-[Repositório](https://github.com/Sgnsilv/RideSmart)
+`Python` `Machine Learning` `NLP` `Streamlit`
 
-### ThesisMiner
+</td>
+<td width="50%" valign="top">
 
-Pipeline de mineração de textos para análise de tendências tecnológicas em trabalhos de conclusão de curso de Engenharia da Computação.
+### 🗺️ [RideSmart](https://github.com/Sgnsilv/RideSmart)
+Otimização de rotas e pontos de embarque com a malha viária real de Natal/RN, comparando algoritmos de caminhos mínimos.
 
-**Python · NLP · TF-IDF · NMF · Scikit-learn**
+`Python` `OSMnx` `NetworkX` `A*`
 
-[Repositório](https://github.com/gabriel26077/ThesisMiner)
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-## Pesquisa e engenharia
+### 🏡 [Morada Digital](https://github.com/Sgnsilv/morada-digital-app) · [demonstração](https://sitecta-18bf9.web.app/login)
+Gestão condominial com autenticação, perfis, reservas de áreas comuns, controle de visitantes, avisos e documentos.
 
-Minha trajetória acadêmica também inclui experiências com:
+`React` `JavaScript` `Firebase` `Firestore`
 
-- Deep Learning aplicado à classificação genômica de variantes do SARS-CoV-2.
-- Processamento de sinais eletromiográficos para controle de braços robóticos.
-- Robótica e prototipagem com IEEE RAS.
-- Processamento digital de sinais com Python e MATLAB.
-- Visão computacional e visão robótica.
-- Sistemas embarcados e automação.
+</td>
+</tr>
+</table>
 
-## Contato
+**🤝 Projetos em equipe**
+- 🍽️ [Mandaladaka](https://github.com/Sgnsilv/Mandaladaka): gerenciamento de restaurantes com arquitetura hexagonal (Next.js, Flask, MariaDB)
+- 🎓 [ThesisMiner](https://github.com/gabriel26077/ThesisMiner): mineração de textos em TCCs de Engenharia da Computação (TF-IDF, NMF, Scikit-learn)
 
-- [LinkedIn](https://linkedin.com/in/saransilv)
-- [Portfólio](https://sgnsilv.github.io)
+## 🔬 Pesquisa e engenharia
+
+- 🧬 Deep Learning na classificação genômica de variantes do SARS-CoV-2 (iniciação científica, UFRN)
+- 🦾 Sinais eletromiográficos para controle de braço robótico
+- 🤖 Robótica e prototipagem no IEEE RAS da UFRN
+- 📈 Processamento digital de sinais com Python e MATLAB
+
+## 📊 Estatísticas
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sgnsilv&show_icons=true&hide_border=true&bg_color=fff0f6&title_color=d6336c&icon_color=c77dff&text_color=5a189a" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sgnsilv&layout=compact&hide_border=true&bg_color=fff0f6&title_color=d6336c&text_color=5a189a" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:cdb4db,50:ffafcc,100:ffc8dd&height=100&section=footer" width="100%"/>
